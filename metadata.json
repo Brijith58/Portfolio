@@ -1,0 +1,8 @@
+{
+  "name": "Remix: BMP Portfolio",
+  "description": "Architectural, minimal engineering portfolio for Brijith Manikandan, built with raw structural grids and interactive 3D elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
